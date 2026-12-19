@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f1f5f9;
+    --border-hairline: rgba(15, 23, 42, 0.1);
+    --text-primary: #0f172a;
+    --text-muted: #475569;
+  }
+
+  .dark {
+    --bg-canvas: #050914;
+    --bg-surface: #0b1326;
+    --bg-subtle: #111c36;
+    --border-hairline: rgba(148, 163, 184, 0.16);
+    --text-primary: #f1f5f9;
+    --text-muted: #94a3b8;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px currentColor;
+}
+
+.dark .headline-outline {
+  -webkit-text-stroke: 1.5px rgba(241, 245, 249, 0.92);
+}
+
+:not(.dark) .headline-outline {
+  -webkit-text-stroke: 1.5px #0f172a;
+}
+
+.text-balance {
+  text-wrap: balance;
+}

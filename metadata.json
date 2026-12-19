@@ -1,0 +1,6 @@
+{
+  "name": "FRAUDGUARD",
+  "description": "Explainable hybrid expense fraud detection, point-in-time graph risk scoring, and human-centered audit investigation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
